@@ -1,0 +1,88 @@
+    *{
+        background-color: whitesmoke;
+        font-family: gilroy;
+        font-weight: 500;
+    }
+    #container{
+        height: auto;
+        width: 100%;
+        border: 1px solid black;
+        /* background-color: #F8EBEC; */
+        
+    }
+    .heading{
+        text-align: center;
+        font-size: 40px;
+        text-decoration: underline;
+    }
+    .headiv{
+        position: absolute;
+        height: 10%;
+        left: 29.5%;
+        width: 40.7%;
+        margin: auto;
+        border: 1px solid black;
+        top: 18%;
+        background-color: #F8EBEC;
+        border: 2px solid #EFD0D4;
+        border-bottom: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .lefthead{
+        width: 50%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 18px;
+        font-weight: 700;
+        background-color: #F8EBEC;
+        padding-left: 4%;
+    }
+    .righthead{
+        width: 50%;
+        height: 100%;
+        display: flex;
+        justify-content: end;
+        align-items: center;
+        font-size: 18px;
+        font-weight: 700;
+         background-color: #F8EBEC;
+         padding-right: 15%;
+    }
+    .itemdiv{
+        height: 350px;
+        width: 40%;
+        border: 2px solid #EFD0D4;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1fr 100px;
+        background-color: #F8EBEC;
+        padding: 0px 8px;
+        padding-top: 10px;
+        margin-top: 5.3%;
+        border-top: none;
+    }
+    .namediv{
+        height: 100%;
+        width: 50%;
+        padding: 0px 70px;
+        text-align: left;
+        background-color: #F8EBEC;
+
+        /* display: flex;
+        border: 1px solid green; */
+        /* background-color: green; */
+    }
+     .pricediv{
+        height: 100%;
+        width: 100%;
+        text-align: left;
+        background-color: #F8EBEC;
+        /* display: flex;
+        border: 1px solid blue; */
+        /* background-color: blue; */
+    }
+    
